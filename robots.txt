@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexvoratools.com/sitemap.xml
